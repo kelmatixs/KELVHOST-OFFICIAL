@@ -1,6 +1,6 @@
 {
   "name": "kelvbot",
-  "version": "2.4",
+  "version": "2.4.1",
   "description": "KELVBOT - a customizable WhatsApp bot by KELMATIXS (KELVHOST)",
   "main": "index.js",
   "scripts": {
@@ -17,7 +17,6 @@
     "@malakaofc/yts-search": "1.0.5",
     "adm-zip": "^0.5.16",
     "axios": "^1.7.0",
-    "axios": "^1.22.0",
     "baileys": "latest",
     "pino": "^9.4.0",
     "sharp": "^0.32.6"
