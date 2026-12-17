@@ -1,72 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 652" width="1200" height="652" role="img" aria-label="Settings you change from WhatsApp">
-<title>Settings you change from WhatsApp</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 594" width="1200" height="594" role="img" aria-label="Settings from WhatsApp" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Settings from WhatsApp</title>
 <defs>
-<linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d20"/><stop offset="1" stop-color="#11143a"/></linearGradient>
-<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3ef0b6"/><stop offset="0.5" stop-color="#4aa8ff"/><stop offset="1" stop-color="#a77bff"/></linearGradient>
-<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#9fc2ff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="clip"><rect width="1200" height="652" rx="20"/></clipPath>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#091726"/><stop offset="1" stop-color="#06101a"/></linearGradient>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2be37f"/><stop offset="1" stop-color="#5bb5ff"/></linearGradient>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#5bb5ff" fill-opacity="0.10"/></pattern>
+<clipPath id="c"><rect width="1200" height="594" rx="20"/></clipPath>
 </defs>
 <style>
 text{font-family:'Segoe UI','SF Pro Display',-apple-system,Helvetica,Arial,sans-serif}
-.in{opacity:0;animation:in .75s cubic-bezier(.2,.8,.2,1) forwards}
-@keyframes in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-.inl{opacity:0;animation:inl .75s cubic-bezier(.2,.8,.2,1) forwards}
-@keyframes inl{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
-.run{fill:none;stroke:url(#acc);stroke-width:2;stroke-linecap:round;stroke-dasharray:10 90;animation:run 7s linear infinite}
-@keyframes run{to{stroke-dashoffset:-100}}
-.sweep{animation:sweep 6s ease-in-out infinite}
-@keyframes sweep{0%,25%{transform:translateX(-400px)}75%,100%{transform:translateX(1300px)}}
-.pulse{animation:pl 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes pl{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.35}}
-.h{font-size:30px;font-weight:800;fill:#f1f5ff}
-.t{font-size:19px;font-weight:700;fill:#f1f5ff}
-.d{font-size:15.5px;fill:#a9b8e4}
-.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:15px;font-weight:600;fill:#d7e4ff}
-.pill{font-size:11.5px;font-weight:800;letter-spacing:1px}
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+.h{font-size:28px;font-weight:800;fill:#e9f3ff}
+.sub{font-size:16px;fill:#8fa9c7}
+.t{font-size:19px;font-weight:700;fill:#e9f3ff}
+.d{font-size:15px;fill:#8fa9c7}
+.k{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:15px;font-weight:700;fill:#2be37f}
+.rise{opacity:0;animation:rise .7s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
 @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
 </style>
-<g clip-path="url(#clip)">
-<rect width="1200" height="652" fill="url(#pbg)"/>
-<rect x="0.5" y="0.5" width="1199" height="651" rx="20" fill="none" stroke="#7aa2ff" stroke-opacity="0.22"/>
-<g transform="translate(40 52)"><g class="in" style="animation-delay:0.0s"><circle class="pulse" cx="6" cy="-10" r="5" fill="#3ef0b6"/><text class="h" x="22" y="0">Settings from WhatsApp</text><text class="d" x="24" y="26">Sent by the bot owner</text></g></g>
-<g transform="translate(40 100)"><g class="inl" style="animation-delay:0.20s">
-<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.05"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
-<rect x="20" y="7" width="140" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.setprefix !</text>
-<text class="d" x="440" y="27">Change the command prefix (up to 3 characters)</text></g></g>
-<g transform="translate(40 152)"><g class="inl" style="animation-delay:0.31s">
-<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.03"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
-<rect x="20" y="7" width="167" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.setprefix none</text>
-<text class="d" x="440" y="27">No prefix at all: just type menu, ping, play song name</text></g></g>
-<g transform="translate(40 204)"><g class="inl" style="animation-delay:0.42s">
-<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.05"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
-<rect x="20" y="7" width="167" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.setlang french</text>
-<text class="d" x="440" y="27">The bot speaks French: every reply it sends. 46 languages. .setlang english to go back</text></g></g>
-<g transform="translate(40 256)"><g class="inl" style="animation-delay:0.53s">
-<rect width="1120" height="56" rx="12" fill="#ffffff" fill-opacity="0.03"/><rect width="4" height="56" rx="2" fill="url(#acc)"/>
-<rect x="20" y="13" width="176" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="33">.setmode private</text>
-<text class="d" x="440" y="23">Only the owner and sudo users can use commands, in DMs and groups. .setmode public</text><text class="d" x="440" y="43">reopens it</text></g></g>
-<g transform="translate(40 320)"><g class="inl" style="animation-delay:0.64s">
-<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.05"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
-<rect x="20" y="7" width="222" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.addsudo 233501234567</text>
-<text class="d" x="440" y="27">Give a trusted person owner commands. Or reply to them, or @mention them</text></g></g>
-<g transform="translate(40 372)"><g class="inl" style="animation-delay:0.75s">
-<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.03"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
-<rect x="20" y="7" width="222" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.removesudo  ·  .sudo</text>
-<text class="d" x="440" y="27">Take access away, or see who has it</text></g></g>
-<g transform="translate(40 424)"><g class="inl" style="animation-delay:0.86s">
-<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.05"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
-<rect x="20" y="7" width="277" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.setbotname · .setownername</text>
-<text class="d" x="440" y="27">Put your own names on the menu. For show only: it never gives anyone access</text></g></g>
-<g transform="translate(40 476)"><g class="inl" style="animation-delay:0.97s">
-<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.03"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
-<rect x="20" y="7" width="167" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.copybutton off</text>
-<text class="d" x="440" y="27">Turn the Copy button under translations and AI answers on or off</text></g></g>
-<g transform="translate(40 528)"><g class="inl" style="animation-delay:1.08s">
-<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.05"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
-<rect x="20" y="7" width="112" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.settings</text>
-<text class="d" x="440" y="27">See everything at a glance</text></g></g>
-<g transform="translate(40 580)"><g class="inl" style="animation-delay:1.19s">
-<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.03"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
-<rect x="20" y="7" width="94" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.update</text>
-<text class="d" x="440" y="27">Update the bot to the newest release</text></g></g><rect class="sweep" x="0" y="0" width="300" height="652" fill="url(#sw)" transform="skewX(-18)"/>
-</g></svg>
+<g clip-path="url(#c)">
+<rect width="1200" height="594" fill="url(#bg)"/><rect width="1200" height="594" fill="url(#dots)"/>
+<text class="h" x="48" y="54">Settings, right from WhatsApp</text><text class="sub" x="48" y="82">Sent by the bot owner. Send .settings to see everything at a glance.</text>
+<g class="rise" style="animation-delay:0.10s"><rect x="48" y="104" width="1104" height="38" rx="12" fill="#0d1c2e" stroke="#24425f"/><text class="k" x="68" y="131">.setprefix !</text><text class="d" x="500" y="131" style="font-size:16px">Change the command prefix (up to 3 characters)</text></g>
+<g class="rise" style="animation-delay:0.16s"><rect x="48" y="150" width="1104" height="38" rx="12" fill="#0d1c2e" stroke="#24425f"/><text class="k" x="68" y="177">.setprefix none</text><text class="d" x="500" y="177" style="font-size:16px">No prefix: just type menu, ping, play song name</text></g>
+<g class="rise" style="animation-delay:0.22s"><rect x="48" y="196" width="1104" height="38" rx="12" fill="#0d1c2e" stroke="#24425f"/><text class="k" x="68" y="223">.setlang french</text><text class="d" x="500" y="223" style="font-size:16px">Every bot reply in French. 46 languages</text></g>
+<g class="rise" style="animation-delay:0.28s"><rect x="48" y="242" width="1104" height="38" rx="12" fill="#0d1c2e" stroke="#24425f"/><text class="k" x="68" y="269">.setmode private</text><text class="d" x="500" y="269" style="font-size:16px">Only the owner and sudo users can use commands</text></g>
+<g class="rise" style="animation-delay:0.34s"><rect x="48" y="288" width="1104" height="38" rx="12" fill="#0d1c2e" stroke="#24425f"/><text class="k" x="68" y="315">.addsudo 233501234567</text><text class="d" x="500" y="315" style="font-size:16px">Give a trusted person owner commands</text></g>
+<g class="rise" style="animation-delay:0.40s"><rect x="48" y="334" width="1104" height="38" rx="12" fill="#0d1c2e" stroke="#24425f"/><text class="k" x="68" y="361">.setmenustyle 7</text><text class="d" x="500" y="361" style="font-size:16px">Pick one of 11 phone-friendly menu styles</text></g>
+<g class="rise" style="animation-delay:0.46s"><rect x="48" y="380" width="1104" height="38" rx="12" fill="#0d1c2e" stroke="#24425f"/><text class="k" x="68" y="407">.setbotname · .setownername</text><text class="d" x="500" y="407" style="font-size:16px">Put your own names on the menu (show only)</text></g>
+<g class="rise" style="animation-delay:0.52s"><rect x="48" y="426" width="1104" height="38" rx="12" fill="#0d1c2e" stroke="#24425f"/><text class="k" x="68" y="453">.setcooldown · .setdailylimit</text><text class="d" x="500" y="453" style="font-size:16px">Control how often people can use commands</text></g>
+<g class="rise" style="animation-delay:0.58s"><rect x="48" y="472" width="1104" height="38" rx="12" fill="#0d1c2e" stroke="#24425f"/><text class="k" x="68" y="499">.copybutton off</text><text class="d" x="500" y="499" style="font-size:16px">Turn the Copy button on or off</text></g>
+<g class="rise" style="animation-delay:0.64s"><rect x="48" y="518" width="1104" height="38" rx="12" fill="#0d1c2e" stroke="#24425f"/><text class="k" x="68" y="545">.update</text><text class="d" x="500" y="545" style="font-size:16px">Install the newest release and restart</text></g>
+</g>
+<rect x=".5" y=".5" width="1199" height="593" rx="20" fill="none" stroke="#24425f"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozOGQ3MzBiMy03ZWY2LTRlODQtYjAyYi03MjQ5OTM0N2JhODkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMKFdW8qvtPMphq+yKHGBNIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5MjM4YmM4NC01N2FmLTQxNGItYTRmYy00NDM4MjgyYzIwMGZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNom3jpzw8fhzjx3V1TKLZgNwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggqRFG7Ct2fja08BZFbPBrg8KF1WpUu9cKJo7wUEL9ObakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMxrnFaRYkitEJIxmt1IqUwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILwhMfZeiMDXULV45tah8CHg6lqlLL3tSYBvmMJT2xFkZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRLcZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjM4ZDczMGIzLTdlZjYtNGU4NC1iMDJiLTcyNDk5MzQ3YmE4OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk4Yjk2MGJlLWM5MDctNDY1NC1hN2ZlLWVkYjM2MDRmNWMxOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCpEUbsK3Z+NrTwFkVs8GuDwoXValS71womjvBQQv05tqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggYHfPbvtqGoYMooptoQOjeR1ZQuL+ts+ZzE2Dee6ki/yiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggElbGzRM1B8ZeIyLh7Ki4GseH7KbBo5QHUfHL8rXqf990Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNX0JrqBBfCOlfGVYheBi20dB/4bX3PBtHqEvNXOhyTZdZ8h3Ag7Uvs3vKwQxSP294Gzu4NcdD524f3Tvf1T3fQ=</c2pa:manifest></metadata></svg>
