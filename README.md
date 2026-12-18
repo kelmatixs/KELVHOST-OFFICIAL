@@ -7,7 +7,7 @@
 [![Get session](https://img.shields.io/badge/Get%20Session-Pair%20Now-2be37f?style=for-the-badge&labelColor=07111d)](https://kelmatixs.vercel.app)
 [![Community](https://img.shields.io/badge/WhatsApp-Community-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/D1cxu219TR70FRzITua3Eo?s=cl&p=a&iam=2)
 [![Node](https://img.shields.io/badge/Node.js-%E2%89%A5%2020-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
-[![Version](https://img.shields.io/badge/version-2.6.2-5bb5ff?style=for-the-badge&labelColor=07111d)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.6.4-5bb5ff?style=for-the-badge&labelColor=07111d)](CHANGELOG.md)
 
 [![Stars](https://img.shields.io/github/stars/KELMATIXS/KELVHOST-OFFICIAL?style=social)](https://github.com/KELMATIXS/KELVHOST-OFFICIAL/stargazers)
 [![Forks](https://img.shields.io/github/forks/KELMATIXS/KELVHOST-OFFICIAL?style=social)](https://github.com/KELMATIXS/KELVHOST-OFFICIAL/forks)
