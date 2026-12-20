@@ -4,7 +4,7 @@
 
 <br>
 
-[![Version](https://img.shields.io/badge/version-2.6.5-2563eb?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.6.7-2563eb?style=flat-square)](CHANGELOG.md)
 [![Node](https://img.shields.io/badge/node-%E2%89%A5%2020-2563eb?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![Commands](https://img.shields.io/badge/commands-820%2B-2563eb?style=flat-square)](#-commands)
 [![Self hosted](https://img.shields.io/badge/self--hosted-yes-2563eb?style=flat-square)](#-quick-start)
