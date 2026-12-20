@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="banners/banner.png" alt="KELVBOT: the WhatsApp bot that does it all" width="100%">
+<img src="banners/logo.svg" alt="KELVBOT: WhatsApp bot by KELMATIXS" width="440">
 
 <br>
 
-[![Version](https://img.shields.io/badge/version-2.6.4-4aa8ff?style=for-the-badge)](CHANGELOG.md)
-[![Node](https://img.shields.io/badge/node-%E2%89%A5%2020-3ef0b6?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
-[![Commands](https://img.shields.io/badge/commands-820%2B-a77bff?style=for-the-badge)](#-commands)
-[![Self hosted](https://img.shields.io/badge/self--hosted-yes-0d1534?style=for-the-badge)](#-quick-start)
+[![Version](https://img.shields.io/badge/version-2.6.5-2563eb?style=flat-square)](CHANGELOG.md)
+[![Node](https://img.shields.io/badge/node-%E2%89%A5%2020-2563eb?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![Commands](https://img.shields.io/badge/commands-820%2B-2563eb?style=flat-square)](#-commands)
+[![Self hosted](https://img.shields.io/badge/self--hosted-yes-2563eb?style=flat-square)](#-quick-start)
 
 [**Get your session**](https://kelmatixs.vercel.app) &nbsp;·&nbsp; [**Quick start**](#-quick-start) &nbsp;·&nbsp; [**Configuration**](#-configuration) &nbsp;·&nbsp; [**Troubleshooting**](#-troubleshooting) &nbsp;·&nbsp; [**Change log**](CHANGELOG.md) &nbsp;·&nbsp; [**Join the community**](https://chat.whatsapp.com/D1cxu219TR70FRzITua3Eo?s=cl&p=a&iam=2)
 
@@ -27,8 +27,6 @@ KELVBOT is a self-hosted **WhatsApp bot** that runs on your own number. It plays
 
 ---
 
-<img src="banners/banner-commands.png" alt="820+ commands in one menu" width="100%">
-
 ## 📚 Commands
 
 Send **`.menu`** and every command arrives in **one message** (turn the old several-message menu back on with `.setmenusplit on`).
@@ -46,8 +44,6 @@ Send **`.menu`** and every command arrives in **one message** (turn the old seve
 Lost? Ask **`.findcmd turn a video into a sticker`** or **`.ai how do I set slow mode?`**
 
 ---
-
-<img src="banners/banner-ai.png" alt="AI that operates the bot" width="100%">
 
 ## 🤖 The AI
 
@@ -82,8 +78,6 @@ Lost? Ask **`.findcmd turn a video into a sticker`** or **`.ai how do I set slow
 
 ---
 
-<img src="banners/banner-groups.png" alt="Group shields" width="100%">
-
 ## 🛡️ Group shields
 
 Admins turn these on **per group**. The bot must be a group admin to delete, close or remove.
@@ -110,8 +104,6 @@ Admins turn these on **per group**. The bot must be a group admin to delete, clo
 
 ---
 
-<img src="banners/banner-downloads.png" alt="Downloads" width="100%">
-
 ## 📥 Downloads
 
 Paste a link or use the command. The bot uses several download ways one after another, so one failing does not stop the rest.
@@ -123,8 +115,6 @@ Paste a link or use the command. The bot uses several download ways one after an
 - Limits you control: `.setmaxdl` `.setmaxdur` `.setdlquality`.
 
 ---
-
-<img src="banners/banner-owner.png" alt="Your bot, your rules" width="100%">
 
 ## 👑 Owner, sudo and creator
 
@@ -250,8 +240,6 @@ CHANGELOG.md             everything that changed, version by version
 Ideas and fixes are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Found a security problem? Please read [SECURITY.md](SECURITY.md) first.
 
 <div align="center">
-
-<img src="banners/social-preview.png" alt="KELVBOT" width="70%">
 
 **Built by KELMATIXS** · [kelmatixs.vercel.app](https://kelmatixs.vercel.app) · [Community](https://chat.whatsapp.com/D1cxu219TR70FRzITua3Eo?s=cl&p=a&iam=2)
 
