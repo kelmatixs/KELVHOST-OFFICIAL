@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.9.0
+
+- **`.changelog` works on every host.** It said "no change log" because the host only had the bundled `index.js` and no `CHANGELOG.md` file. The change log is now built INTO the bot (and the file is copied too). `.changelog ai` gives a short, friendly AI summary of the newest version.
+- **After an update the bot sends you a "what's new" preview** (short, written by the AI, with the commands to try). Turn it off with `.updatepreview off`.
+- **AI assistant for plans (`.aiassist on|off`).** It quietly follows a chat, group or private, and when people are organising something (a game, tournament, meeting, trip, contribution) it offers real help: a registration table from the names mentioned, date and time options, a budget split, a poll. It speaks rarely and in the chat's own language / Pidgin. Group admins switch it off per group, the owner everywhere (`.aiassist all off`). Only the last few messages are read, and only when the talk looks like a plan.
+- **Smarter chatbot (`.chatbotsmart on|off`).** It no longer answers every message: it stays quiet while people chat, and joins when somebody talks to it (tag, reply, its name), keeps going while the person follows up, or when a message needs an assistant ("at which time?", "what is inflation?"). It reads the last messages to understand short questions, and ignores personal talk ("how are you?"). It also works for your own questions in chats with friends. Off = old behaviour.
+- **`.aitake` is funnier and more Ghanaian.** Pack names in Pidgin, Twi, Ga, Ewe and Accra slang (`.aitake`, `.aitake pidgin`, `.aitake twi`, `.aitake roast`, or your own words). A sound sticker keeps its sound with `.aitake` too.
+- **Coins.** `.coins`, `.buycoins` (packs paid with Paystack or Flutterwave: the creator adds the secret key later with `.setpay`, the coins arrive by themselves after paying), `.paid`, `.sendcoins`. Creator: `.addcoins`, `.removecoins`, `.setcoinpack`, `.setpay`, `.coinboard`. The creator has unlimited coins.
+- **Panels from WhatsApp.** `.panelplans`, `.createpanel <plan> <username>`, `.mypanels`, `.renewpanel`, `.deletepanel` on a Pterodactyl panel, paid with coins (free for the creator). Login details go to the buyer's private chat. Panels expire: a warning a day before, suspended when over, deleted after the grace days. Creator: `.setpanel`, `.panelplan`, `.panelstatus`, `.allpanels`, `.suspendpanel`, `.panelsweep`.
+
 ## 2.8.0
 
 - **AI uses Prexzy first.** Every answer starts on the Prexzy gateway (all its models); the keys from `.keys` (Gemini, Groq, Cerebras, Mistral, OpenRouter, your own address) start 1.2 s later or at once if Prexzy fails, then the free Pollinations service. `.ai` pictures also try Prexzy (`genimage`, `zimage`) before Pollinations. Reading a picture (vision) still needs a Gemini key.

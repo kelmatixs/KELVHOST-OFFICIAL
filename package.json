@@ -1,12 +1,13 @@
 {
   "name": "kelvbot",
-  "version": "2.6.7",
+  "version": "2.9.0",
   "description": "KELVBOT - a customizable WhatsApp bot by KELMATIXS (KELVHOST)",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
     "build:obfuscate": "node scripts/obfuscate.js",
     "check": "node scripts/check.js",
+    "changelog": "node scripts/sync-changelog.js",
     "export:commands": "node scripts/export-commands.js"
   },
   "engines": {
