@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.9.3
+
+- **AI keeps answering** when one model (such as DeepSeek) reaches its limit: other models, then your own keys, take over.
+- **Coins and panels for everyone:** a bot without its own payment key or panel sends people to the website shop.
+
 ## 2.9.2
 
 - **Shared keys are private.** Only bots paired through the website (and the creator) can read them. Needs the new `server.js` on the pair service.
