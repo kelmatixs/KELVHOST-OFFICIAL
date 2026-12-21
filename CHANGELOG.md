@@ -2,6 +2,8 @@
 
 ## 2.9.3
 
+- **Only the creator has owner access to coins and panels.** `.coins` now shows each person's own balance and panels.
+
 - **AI keeps answering** when one model (such as DeepSeek) reaches its limit: other models, then your own keys, take over.
 - **Coins and panels for everyone:** a bot without its own payment key or panel sends people to the website shop.
 
@@ -13,7 +15,7 @@
 
 - **Menu with a picture / video is ONE message.** The whole menu is the caption; nothing is split. If your phone cuts it, use `.setmenumedia card`.
 - **Keys set by the creator now reach paired bots.** They are sent to every key service address, an empty answer no longer ends the search or wipes saved keys, and a paired bot uses the creator's value over its own old one. The Pollinations key is shared too.
-- **Coins and panels work on every bot.** Each bot has its own wallet and its own Pterodactyl panel, run by that bot's owner.
+- **Coins and panels:** everyone can use them; only the creator has the admin tools.
 - **Panels: choose your own email, password and server name.** `.createpanel bronze kelvin | you@gmail.com | MyPass123 | My Server`
 - **Buying coins says "coming soon"** until a payment key is set.
 - **Prexzy commands.** Backup addresses for downloads, YouTube search and lyrics; `.aio`, `.aidream` and `.hostcheck` fixed; `.terabox` removed (the gateway no longer lists it).
