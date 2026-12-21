@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.9.2
+
+- **Shared keys are private.** Only bots paired through the website (and the creator) can read them. Needs the new `server.js` on the pair service.
+
+## 2.9.1
+
+- **Menu with a picture / video is ONE message.** The whole menu is the caption; nothing is split. If your phone cuts it, use `.setmenumedia card`.
+- **Keys set by the creator now reach paired bots.** They are sent to every key service address, an empty answer no longer ends the search or wipes saved keys, and a paired bot uses the creator's value over its own old one. The Pollinations key is shared too.
+- **Coins and panels work on every bot.** Each bot has its own wallet and its own Pterodactyl panel, run by that bot's owner.
+- **Panels: choose your own email, password and server name.** `.createpanel bronze kelvin | you@gmail.com | MyPass123 | My Server`
+- **Buying coins says "coming soon"** until a payment key is set.
+- **Prexzy commands.** Backup addresses for downloads, YouTube search and lyrics; `.aio`, `.aidream` and `.hostcheck` fixed; `.terabox` removed (the gateway no longer lists it).
+
 ## 2.9.0
 
 - **`.changelog` works on every host.** It said "no change log" because the host only had the bundled `index.js` and no `CHANGELOG.md` file. The change log is now built INTO the bot (and the file is copied too). `.changelog ai` gives a short, friendly AI summary of the newest version.
