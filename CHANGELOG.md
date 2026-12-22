@@ -2,6 +2,8 @@
 
 ## 2.9.3
 
+- **One creator number.** Only 0507408667 has creator access. Every other number is a normal paired bot.
+
 - **Only the creator has owner access to coins and panels.** `.coins` now shows each person's own balance and panels.
 
 - **AI keeps answering** when one model (such as DeepSeek) reaches its limit: other models, then your own keys, take over.
