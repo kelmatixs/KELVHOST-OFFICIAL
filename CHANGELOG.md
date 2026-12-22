@@ -2,6 +2,8 @@
 
 ## 2.9.3
 
+- **AI order:** Prexzy is the main; your own keys (Gemini, Groq...) are the backup and take over at once when Prexzy or one of its models fails, then the free service.
+
 - **Downloads on small panels:** a song needs 70 MB free (was 200), so a small disk no longer refuses every download. A failed download shows the shared-keys status to the owner.
 
 - **One creator number.** Only 0507408667 has creator access. Every other number is a normal paired bot.
