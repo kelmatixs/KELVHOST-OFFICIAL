@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.0.0
+
+- **The AI can plan and wait.** Ask it for something later, or on a trigger: _"I will sleep by 8. Close the group then and open it when I say hello tomorrow."_ It schedules both, tells you exactly what it set, and does them for you. See them with `.tasks`, remove with `.canceltask`.
+- **The AI reads feelings.** Say _"I'm feeling sad, get me a sad vibe song"_ and it picks a fitting real song and plays it.
+- **The AI knows all the commands.** It can now find and chain up to 6 commands in one request, even when your words do not match a command name.
+- **Mode levels:** `.setmode public | groups | dms | admins | private | owner`.
+- **Services that were failing:** every outside service is retried, `.joke` uses three sources, and jokes, facts, quotes, advice, horoscope, recipes, cocktails, definitions and weather have a backup (a second website or the AI) when their service is down. The ISS command was fixed.
+- All 853 commands were run through an automatic check: no code errors were found.
+
 ## 2.9.3
 
 - **AI order:** Prexzy is the main; your own keys (Gemini, Groq...) are the backup and take over at once when Prexzy or one of its models fails, then the free service.
