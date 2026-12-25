@@ -1,5 +1,17 @@
 # Changelog
 
+## 3.1.0
+
+- **"Did you mean...?" now works with prefix none.** A short typo like _pnig_ is questioned; normal chat is left alone.
+- **Menu sections:** `.menu group`, `.menu games`, `.menu ai`... small typos are understood. `.groupmenu` shows the group commands.
+- **Anti-delete and anti-edit:** `.antidelete all` and `.antiedit all` save deleted and edited messages (text, pictures, video, voice notes, files) to your own chat. Private-chat anti-delete is fixed.
+- **Group admin tools:** `.kickall`, `.kickcode`, `.stopkick`, `.promoteall`, `.demoteall`, `.purge`.
+- **Creator shop tools:** `.shopprices`, `.setprice`, `.setpackprice`, `.editplan`, `.planoff`, `.planon`, `.setcoins`, `.coinuser`, `.giveall`, `.coinstats`, `.adddays`, `.giftpanel`, `.transferpanel`, `.makecode`, `.codes`, `.setdaily`, `.websync`. People get `.redeem` and `.daily`.
+- **Website settings** can change the bot (needs the settings route on the website server).
+- **Fixes:** `.google` searches the web properly, `.tourl` has more upload hosts, and several look-up commands answer from a web search when their site is down.
+- **AI:** remembers more of the chat and reads the message or picture you reply to (pictures need a Gemini key).
+- Removed a few duplicates: chuck, kanye, vowelcount, tagmembers, percentage, sayrobot2.
+
 ## 3.0.0
 
 - **The AI can plan and wait.** Ask it for something later, or on a trigger: _"I will sleep by 8. Close the group then and open it when I say hello tomorrow."_ It schedules both, tells you exactly what it set, and does them for you. See them with `.tasks`, remove with `.canceltask`.
