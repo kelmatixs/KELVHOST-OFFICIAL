@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.1.1
+
+- `.kickall` now removes admins too. The group owner, the person running it and the bot stay.
+- New `.kickword <word>`: when you send that word in the group, everyone is removed after a 10 second countdown (`.stopkick` cancels).
+
 ## 3.1.0
 
 - **"Did you mean...?" now works with prefix none.** A short typo like _pnig_ is questioned; normal chat is left alone.
