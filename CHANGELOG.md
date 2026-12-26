@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.2.0
+
+- A menu video now plays with its sound, and a menu with a picture or video shows every command in one compact caption.
+- New `.stickersound` (sound for a silent sticker) and `.setsound` (attach your own).
+- New game `.frankaa` / `.kf` (Kwasiada Frankaa). `.ttt` is now the shortcut for tic-tac-toe.
+- Website: panel settings, shop switches, announcements and unlimited plans reach the bot.
+
 ## 3.1.1
 
 - `.kickall` now removes admins too. The group owner, the person running it and the bot stay.
