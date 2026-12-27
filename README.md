@@ -9,7 +9,7 @@
 [![Commands](https://img.shields.io/badge/commands-820%2B-2563eb?style=flat-square)](#-commands)
 [![Self hosted](https://img.shields.io/badge/self--hosted-yes-2563eb?style=flat-square)](#-quick-start)
 
-[**Get your session**](https://kelmatixs.vercel.app) &nbsp;·&nbsp; [**Quick start**](#-quick-start) &nbsp;·&nbsp; [**Configuration**](#-configuration) &nbsp;·&nbsp; [**Troubleshooting**](#-troubleshooting) &nbsp;·&nbsp; [**Change log**](CHANGELOG.md) &nbsp;·&nbsp; [**Join the community**](https://chat.whatsapp.com/D1cxu219TR70FRzITua3Eo?s=cl&p=a&iam=2)
+[**Get your session**](https://pairkelvhost.vercel.app) &nbsp;·&nbsp; [**Quick start**](#-quick-start) &nbsp;·&nbsp; [**Configuration**](#-configuration) &nbsp;·&nbsp; [**Troubleshooting**](#-troubleshooting) &nbsp;·&nbsp; [**Change log**](CHANGELOG.md) &nbsp;·&nbsp; [**Join the community**](https://chat.whatsapp.com/D1cxu219TR70FRzITua3Eo?s=cl&p=a&iam=2)
 
 </div>
 
@@ -146,7 +146,7 @@ Owner-only and creator-only commands **do not exist** for other people: they are
 
 ## 🚀 Quick start
 
-**1. Get a session.** Open **[kelmatixs.vercel.app](https://kelmatixs.vercel.app)**, enter your WhatsApp number and pair it. You receive a **SESSION_ID** that starts with `KELV~`.
+**1. Get a session.** Open **[pairkelvhost.vercel.app](https://pairkelvhost.vercel.app)**, enter your WhatsApp number and pair it. You receive a **SESSION_ID** that starts with `KELV~`.
 
 **2. Run the bot.** Pick one:
 
@@ -241,7 +241,7 @@ Ideas and fixes are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Found a sec
 
 <div align="center">
 
-**Built by KELMATIXS** · [kelmatixs.vercel.app](https://kelmatixs.vercel.app) · [Community](https://chat.whatsapp.com/D1cxu219TR70FRzITua3Eo?s=cl&p=a&iam=2)
+**Built by KELMATIXS** · [pairkelvhost.vercel.app](https://pairkelvhost.vercel.app) · [Community](https://chat.whatsapp.com/D1cxu219TR70FRzITua3Eo?s=cl&p=a&iam=2)
 
 <sub>The creator credit in the bot is part of its code and is not a setting.</sub>
 

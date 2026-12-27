@@ -2,6 +2,10 @@
 
 ## 3.3.0
 
+- Links now point to pairkelvhost.vercel.app.
+- `.aitrain` teaches your AI, and the website has a Train AI box.
+- Frankaa accepts moves like 3,2 and gives a hint on request.
+- Cleaner look with no side borders. A menu picture or video is followed by the full command list.
 - Website coin and panel prices reach the bot, also without pairing on the website.
 - `.stickersound` sends the sticker with the sound inside it.
 - The menu under a video looks like the normal menu, sorted with counts (`.setmenulayout grid` for a shorter one).
