@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.3.0
+
+- Website coin and panel prices reach the bot, also without pairing on the website.
+- `.stickersound` sends the sticker with the sound inside it.
+- The menu under a video looks like the normal menu, sorted with counts (`.setmenulayout grid` for a shorter one).
+- Kwasiada Frankaa: picture board, one-number moves, easy / normal / hard. Cleaner game screens and answers.
+- Voice commands always send a playable voice note, with backup voices.
+- The AI can read the recent chat when you ask about it, picks up moods, and answers `ai ...` without the dot.
+
 ## 3.2.0
 
 - A menu video now plays with its sound, and a menu with a picture or video shows every command in one compact caption.

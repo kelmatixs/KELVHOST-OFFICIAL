@@ -1,6 +1,6 @@
 {
   "name": "kelvbot",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "description": "KELVBOT - a customizable WhatsApp bot by KELMATIXS (KELVHOST)",
   "main": "index.js",
   "scripts": {
