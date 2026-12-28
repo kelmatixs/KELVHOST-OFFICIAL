@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.3.1
+
+- Ask for things at a time: `.schedule` or `.ai check for update at 8pm`, also daily.
+- Updates reach users only after the developer approves them (`.approve`). `.checkupdate` and `.autoupdate`.
+- A menu picture or video shows numbered sections; reply with a number to open one.
+
 ## 3.3.0
 
 - Links now point to pairkelvhost.vercel.app.
