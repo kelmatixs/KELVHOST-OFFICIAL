@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.4.2
+
+- **Fixed: video calls.** The bot picked up, hung up and sent the video as a message. It now stays on the call and plays it.
+- Calls with a video or voice set are never declined. If the bot cannot pick up, you get a message saying why.
+- **Website "Launch in one go":** no session ID message; your bot is created, installed and sends its welcome.
+- The welcome message is retried if the first send fails.
+
 ## 3.4.1
 
 - A call the engine misses is now declined after a few seconds and your media is sent as a message. `.callstatus` shows what happened to the last call.
