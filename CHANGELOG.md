@@ -1,5 +1,21 @@
 # Changelog
 
+## 3.4.1
+
+- **Fixed: commands failing for everyone except the creator.** A file needed to run commands was missing from 3.4.0.
+- **Fixed: automatic replies, chatbot, games and view-once replies.** A second missing file stopped them.
+- **Fixed: `.setcallvideo` / `.setcallvoice`.** Callers now get your media: live on hosts that can answer calls, otherwise as a message. Voice is saved as a real voice note.
+- **Fixed: `.giftpanel`.** Only the egg is needed (`.giftpanel node`). Plan, number or tag, username, email, password and server name are optional.
+- Email, password and server name are kept when a panel asks Node.js or Python.
+- **Premium:** `.premium`. Creator: `.addpremium`, `.delpremium`, `.lockcmd`, `.unlockcmd`.
+- **Business:** `.business`, `.bizgreet`, `.additem`, `.delitem`, `.catalog`.
+
+## 3.4.0
+
+- **Calls:** `.setcallvideo`, `.setcallvoice`, `.setcalltext`, `.callstatus`, `.calloff`.
+- `.aitraining` shows what your AI has been taught, `.aiuntrain` removes lessons.
+- `.updates` explains in plain words what to do about updates.
+
 ## 3.3.1
 
 - Ask for things at a time: `.schedule` or `.ai check for update at 8pm`, also daily.
