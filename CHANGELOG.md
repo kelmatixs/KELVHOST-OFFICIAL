@@ -2,12 +2,13 @@
 
 ## 3.4.1
 
+- A call the engine misses is now declined after a few seconds and your media is sent as a message. `.callstatus` shows what happened to the last call.
 - **Fixed: commands failing for everyone except the creator.** A file needed to run commands was missing from 3.4.0.
 - **Fixed: automatic replies, chatbot, games and view-once replies.** A second missing file stopped them.
 - **Fixed: `.setcallvideo` / `.setcallvoice`.** Callers now get your media: live on hosts that can answer calls, otherwise as a message. Voice is saved as a real voice note.
 - **Fixed: `.giftpanel`.** Only the egg is needed (`.giftpanel node`). Plan, number or tag, username, email, password and server name are optional.
 - Email, password and server name are kept when a panel asks Node.js or Python.
-- **Premium:** `.premium`. Creator: `.addpremium`, `.delpremium`, `.lockcmd`, `.unlockcmd`.
+- **Premium commands:** `.aivideo`, `.img2video`, `.textvideo`, `.bratvideo`, `.sketchanim`, `.aiart`, `.aidream`, `.imagine`, `.addaudio`, `.aitake`, `.tgsticker`, `.tgget`. Check with `.premium`. Creator: `.addpremium`, `.delpremium`, `.lockcmd`, `.unlockcmd`.
 - **Business:** `.business`, `.bizgreet`, `.additem`, `.delitem`, `.catalog`.
 
 ## 3.4.0
