@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.4.6
+
+- **Calls:** the bot also tries relay port 3480, to fix `Timed out opening the relay channel`.
+
 ## 3.4.5
 
 - `.callstatus` tests whether the server allows UDP, which live calls need.
