@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.4.7
+
+- Calls: upgraded to Baileys 7.3.0 and baileys-voip 0.1.3, which adds a second way to reach WhatsApp's call servers. All ways are tried at once.
+- No more italics. Capital-letter headings use a bold display font.
+
 ## 3.4.6
 
 - **Calls:** the bot also tries relay port 3480, to fix `Timed out opening the relay channel`.
