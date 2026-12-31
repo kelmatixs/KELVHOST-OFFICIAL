@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.4.5
+
+- `.callstatus` tests whether the server allows UDP, which live calls need.
+
 ## 3.4.4
 
 - **Fixed: `Engine error: Invalid URL`.** The release build no longer packs the calling engine inside `index.js`.
