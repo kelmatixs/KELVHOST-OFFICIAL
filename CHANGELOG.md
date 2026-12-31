@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.4.8
+
+- Calls ring for 15 seconds before the bot answers, so you can take them yourself. Change it with `.setring`.
+
 ## 3.4.7
 
 - Calls: upgraded to Baileys 7.3.0 and baileys-voip 0.1.3, which adds a second way to reach WhatsApp's call servers. All ways are tried at once.
