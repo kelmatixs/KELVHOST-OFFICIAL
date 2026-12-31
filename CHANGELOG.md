@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.4.3
+
+- `.callstatus` now shows the engine's error and the installed versions, to find why a call is not picked up.
+- The bot waits longer before reporting a missed pickup, because the first call loads the engine.
+
 ## 3.4.2
 
 - **Fixed: video calls.** The bot picked up, hung up and sent the video as a message. It now stays on the call and plays it.
