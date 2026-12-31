@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.4.4
+
+- **Fixed: `Engine error: Invalid URL`.** The release build no longer packs the calling engine inside `index.js`.
+- A call not picked up in about 12 seconds is declined and your video or voice is sent as a message.
+
 ## 3.4.3
 
 - `.callstatus` now shows the engine's error and the installed versions, to find why a call is not picked up.
